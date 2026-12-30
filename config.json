@@ -1,0 +1,16 @@
+{
+  "best_model_name": "Model A (MSE)",
+  "loss_function": "MSE",
+  "threshold": 1.1071045398712158,
+  "threshold_percentile": 95.0,
+  "error_metric": "MSE",
+  "features": [
+    "Temperature",
+    "Vibration",
+    "Pressure",
+    "Motor_RPM",
+    "Current",
+    "Working_Hours"
+  ],
+  "val_mse": 0.477643221616745
+}
